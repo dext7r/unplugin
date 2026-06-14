@@ -20,7 +20,7 @@ catalog:
   ansis: ^4.2.0
   bumpp: ^10.4.0
   bun-types-no-globals: ^1.3.6
-  esbuild: ^0.27.2
+  esbuild: ^0.28.1
   eslint: ^9.39.2
   eslint-plugin-format: ^1.3.1
   jiti: ^2.6.1
